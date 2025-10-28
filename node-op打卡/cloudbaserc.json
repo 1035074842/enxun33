@@ -1,0 +1,24 @@
+{
+  "$schema": "https://framework-1258016615.tcloudbaseapp.com/schema/latest.json",
+  "version": "2.0",
+  "envId": "{{envId}}",
+  "region": "ap-guangzhou",
+  "functions": [
+    {
+      "name": "checkin-app",
+      "timeout": 60,
+      "envVariables": {
+        "NODE_ENV": "production"
+      },
+      "runtime": "Nodejs16.13",
+      "handler": "server.handler",
+      "installDependency": true,
+      "ignore": ["node_modules", "node_modules/**/*", ".git", "README.md"]
+    }
+  ],
+  "path": {
+    "name": "checkin-app",
+    "path": "/",
+    "function": "checkin-app"
+  }
+}
